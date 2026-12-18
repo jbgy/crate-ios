@@ -17,11 +17,11 @@
       "tintColor": "#E8833A",
       "version": "0.1.0",
       "buildVersion": "100",
-      "versionDate": "2026-12-18T10:16:24Z",
+      "versionDate": "2026-12-18T10:24:40Z",
       "downloadURL": "https://github.com/jbgy/crate-ios/releases/download/v0.1.0/Crate.ipa",
-      "size": 699897,
+      "size": 680073,
       "minOSVersion": "17.0",
-      "sha256": "620e97ba9af193082821e1f6e959711e30c9a79c1a9a0e0a6c9f6c711a7e9294"
+      "sha256": "9413d161753435372eb9b093f9a206d8c335ee1fb8372cdfce40cb6be9eb724c"
     }
   ],
   "news": [
@@ -29,7 +29,7 @@
       "title": "Crate 0.1.0",
       "identifier": "0.1.0-100",
       "caption": "Add app icons and their generator.",
-      "date": "2026-12-18T10:16:24Z",
+      "date": "2026-12-18T10:24:40Z",
       "tintColor": "#E8833A",
       "notify": false,
       "appID": "iOS.jbugel.crate",
