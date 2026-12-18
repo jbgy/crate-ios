@@ -12,24 +12,24 @@
       "bundleIdentifier": "iOS.jbugel.crate",
       "developerName": "jbgy",
       "subtitle": "Crate · Build 100",
-      "localizedDescription": "Added:\n- Standalone native iOS app for iPhone and iPad\n- Connect to a Crate server, sign in with an owner account, two-factor code or API key\n- Queue links, review downloads and follow live progress\n- Browse the music library and view cover art\n- Read-only preview mode without signing in\n\nUnsigned IPA for iOS 17.0 and later.",
+      "localizedDescription": "Changed:\n- Add app icons and their generator\n- Add release scripts, AltStore feed and landing page\n- Add build, feed and release workflows\n- Document the iOS app and release flow\n\nUnsigned IPA for iOS 17.0 and later.",
       "iconURL": "https://raw.githubusercontent.com/jbgy/crate-ios/refs/heads/main/docs/icon.png",
       "tintColor": "#E8833A",
       "version": "0.1.0",
       "buildVersion": "100",
-      "versionDate": "2026-12-18T11:10:00Z",
+      "versionDate": "2026-12-18T10:16:24Z",
       "downloadURL": "https://github.com/jbgy/crate-ios/releases/download/v0.1.0/Crate.ipa",
-      "size": 699898,
+      "size": 699897,
       "minOSVersion": "17.0",
-      "sha256": "68a3b11b07f1871da5d6c619ff1ec379b0f4a68f4822e3f363e764a3f674ebf6"
+      "sha256": "620e97ba9af193082821e1f6e959711e30c9a79c1a9a0e0a6c9f6c711a7e9294"
     }
   ],
   "news": [
     {
       "title": "Crate 0.1.0",
       "identifier": "0.1.0-100",
-      "caption": "Standalone native iOS app for iPhone and iPad.",
-      "date": "2026-12-18T11:10:00Z",
+      "caption": "Add app icons and their generator.",
+      "date": "2026-12-18T10:16:24Z",
       "tintColor": "#E8833A",
       "notify": false,
       "appID": "iOS.jbugel.crate",
