@@ -1,0 +1,49 @@
+name: App
+
+# The native iOS app on its own. Kept apart from the feed checks so a broken
+# markdown link never makes the app look broken.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Crate/**'
+      - 'Crate.xcodeproj/**'
+      - 'Info.plist'
+      - 'scripts/build-ipa.sh'
+      - '.github/workflows/app.yml'
+  pull_request:
+    paths:
+      - 'Crate/**'
+      - 'Crate.xcodeproj/**'
+      - 'Info.plist'
+      - 'scripts/build-ipa.sh'
+      - '.github/workflows/app.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: app-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build iOS
+    runs-on: xcode-27
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build
+        run: |
+          xcodebuild \
+            -project Crate.xcodeproj \
+            -scheme Crate \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            build
